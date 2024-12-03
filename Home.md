@@ -2,4 +2,4 @@
 
 
 
-![Zeus6-animado](https://github.com/user-attachments/assets/2855da6b-ec35-4a2e-92c0-7388612f4581)
+![Zeus6](https://github.com/user-attachments/assets/25c417dc-6545-4691-baaa-b46f2054c9e0)
