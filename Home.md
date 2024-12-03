@@ -2,4 +2,4 @@
 
 
 
-![My-img8bit-com-Effect](https://github.com/user-attachments/assets/5ca49ba6-779d-417e-9cf0-f0fdc302c17d)
+![Zeus6-animado](https://github.com/user-attachments/assets/2855da6b-ec35-4a2e-92c0-7388612f4581)
