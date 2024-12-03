@@ -1,4 +1,5 @@
 **Bem-vindo ao Script-Zeus-365**
 
 
-![Zeus6](https://github.com/user-attachments/assets/aa985237-09ef-4c22-9429-e6acd6fb4b61)
+
+![My-img8bit-com-Effect](https://github.com/user-attachments/assets/5ca49ba6-779d-417e-9cf0-f0fdc302c17d)
