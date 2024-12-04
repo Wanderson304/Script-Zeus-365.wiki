@@ -4,4 +4,4 @@
 
 <br>
 
-[ACESSAR CÓDIGO DO SCRIPT]() <br>
+[ACESSAR CÓDIGO DO SCRIPT](https://github.com/Wanderson304/Script-Zeus-365) <br>
