@@ -5,4 +5,4 @@
 <br>
 <br>
 
-[ACESSAR CÓDIGO DO SCRIPT] <br>
+[ACESSAR CÓDIGO DO SCRIPT]() <br>
