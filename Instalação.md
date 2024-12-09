@@ -84,7 +84,7 @@ Iniciando o Script-Zeus. Após a instalação/configuração a tela inicial ser�
 ![image](https://github.com/user-attachments/assets/562b3c2d-ada1-42d0-a28b-9356ff6e3b74)
 
 
-Mas caso não abra automaticamente basta acessar a pasta C:\Script-Zeus\App e executar o arquivo **Home.sp1**, <br>
+Mas caso não abra automaticamente basta acessar a pasta **C:\Script-Zeus\App** e executar o arquivo **Home.sp1**, <br>
 clique com o botão direito encima do arquivo e depois na opção **Executar com o PowerShell**
 
 O arquivo **Home.ps1** fica localizado no caminho C:\Script-Zeus\App, porém para facilitar <br>
@@ -94,7 +94,7 @@ você pode criar um atalho na área de trabalho. <br>
 
 Pronto agora é aproveitar ⚡️🔱⚡️ 🏛️ ⚡️🔱⚡️ !!!
 
-Caso enfrente problemas durante a instalação e o uso do Script Zeus acesse o fórum de ajuda:
+Caso enfrente problemas durante a instalação ou o uso do Script Zeus acesse o fórum de ajuda:
 
 [CLIQUE AQUI PARA ABRIR O FóRUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
 
