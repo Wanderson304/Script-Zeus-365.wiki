@@ -5,9 +5,7 @@
 ## Me pague um Café
 
 
-
-
-![image](https://github.com/user-attachments/assets/37b9aa08-d055-4aaf-b521-d6ae53ef0290)
+![image](https://github.com/user-attachments/assets/5f4b4b7a-810a-4f81-9f5a-e50296983d9b)
 
 <br>
 
