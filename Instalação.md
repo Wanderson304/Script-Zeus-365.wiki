@@ -82,9 +82,7 @@ O arquivo **Home.ps1** fica localizado no caminho C:\Script-Zeus\App, para facil
 
 ![image](https://github.com/user-attachments/assets/4adaf5b3-effe-489d-b513-5ff6fea32521)
 
-Pronto agora é aproveitar !!!
-
-![Zeus6-animado](https://github.com/user-attachments/assets/557293d9-fd23-400a-8725-d6d5a98286d7)
+Pronto agora é aproveitar ⚡️🔱⚡️ 🏛️ ⚡️🔱⚡️ !!!
 
 Caso enfrente problemas durante a instalação e o uso do Script Zeus acesse o fórum de ajuda:
 
