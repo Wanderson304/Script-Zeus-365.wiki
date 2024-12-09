@@ -50,7 +50,8 @@ Botão de Download fica na direita superior da janela <br>
 > - A pasta **Script-Zeus** deve ser única, só deve existir uma pasta com esse nome dentro da unidade C://<br>
 
 
-Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
+Extraia o arquivo "Script-Zeus-365-main" e mude o nome da pasta extraída  para **Zeus-365**
+Após isso jogue a pasta  **Zeus-365** dentro da unidade C:\ do seu sistema <br>
 
 Abra o aplicativo PowerShell com permissão de administrador <br>
 
