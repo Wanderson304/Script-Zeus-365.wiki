@@ -8,10 +8,10 @@
 Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisitos abaixo:
 
 > [!IMPORTANT]
-> Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
-> PowerShell V.7 ou Superior <br>
-> Windows 10 ou Superior <br>
-> Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
+> - Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
+> - PowerShell V.7 ou Superior <br>
+> - Windows 10 ou Superior <br>
+> - Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
 #### Passo 1:  <br>
 Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
@@ -46,12 +46,12 @@ Botão de Download fica na direita superior da janela >br>
 ![image](https://github.com/user-attachments/assets/8ddc93b4-5e44-41c1-9e80-76758394a510)
 
 > [!IMPORTANT]
-> Você deve baixar apenas a pasta **Script-Zeus.rar** em seguida extrair<br>
+> - Você deve baixar apenas a pasta **Script-Zeus.rar** em seguida extrair<br>
 
 Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
 
 > [!IMPORTANT]
-> A pasta Script-Zeus deve ser única, só deve existir uma pasta com esse nome !** em seguida extrair<br>
+> - A pasta Script-Zeus deve ser única, só deve existir uma pasta com esse nome !** em seguida extrair<br>
 
 Abra o aplicativo PowerShell com permissão de administrador <br>
 
