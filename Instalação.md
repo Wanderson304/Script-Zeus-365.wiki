@@ -23,7 +23,7 @@ Caso NÃO - CLIQUE [AQUI](https://github.com/PowerShell/PowerShell/releases/down
 Verifique se Excel que você está usando é o 2016 ou posterior  <br>
 somente a partir da versão 2016 é possível usar o Power Query<br>
 
-Caso SIM - AVANCE PARA O PASSO 3 <br>
+Caso SIM - AVANCE PARA O PASSO 4 <br>
 Caso NÃO - NÃO PROSSIGA COM A INSTALAÇÃO
 
 #### Passo 3: <br>
@@ -79,11 +79,16 @@ Durante a configuração você vai precisar confirmar algumas perguntas.
 
 ### Passo 5: <br>
 
-Iniciando o Zeus 365. Após a 1] configuração a tela inicial será aberta, mas caso não abra <br>
-automaticamente basta executar o arquivo Home.sp1, clique com o botão direito encima do arquivo e <br>
-depois na opção **Executar com o PowerShell**
+Iniciando o Script-Zeus. Após a instalação/configuração a tela inicial será abert <br>
 
-O arquivo **Home.ps1** fica localizado no caminho C:\Script-Zeus\App, para facilitar crie uma atalho na área de trabalho.
+![image](https://github.com/user-attachments/assets/562b3c2d-ada1-42d0-a28b-9356ff6e3b74)
+
+
+Mas caso não abra automaticamente basta acessar a pasta C:\Script-Zeus\App e executar o arquivo **Home.sp1**, <br>
+clique com o botão direito encima do arquivo e depois na opção **Executar com o PowerShell**
+
+O arquivo **Home.ps1** fica localizado no caminho C:\Script-Zeus\App, porém para facilitar <br>
+você pode criar um atalho na área de trabalho. <br>
 
 ![image](https://github.com/user-attachments/assets/4adaf5b3-effe-489d-b513-5ff6fea32521)
 
