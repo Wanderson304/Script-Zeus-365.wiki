@@ -48,7 +48,7 @@ Botão de Download fica na direita superior da janela <br>
 
 > [!IMPORTANT]
 > - Você deve baixar apenas a pasta **Script-Zeus** em seguida extrair<br>
-> - A pasta **Script-Zeus** deve ser única. deve existir uma única pasta com esse nome dentro da unidade C://<br>
+> - A pasta **Script-Zeus** deve ser única. Deve existir uma única pasta com esse nome dentro da unidade C://<br>
 
 Após baixar a pasta **Zeus-365** Extraia para o mesmo nome  <br>
 
