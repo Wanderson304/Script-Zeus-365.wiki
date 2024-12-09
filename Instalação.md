@@ -40,7 +40,7 @@ Caso NÃO - NÃO PROSSIGA COM A INSTALAÇÃO
 
 Realizar configuração do Zeus 365
 
-Baixe o arquivo do Script Zeus [AQUI](https://github.com/Wanderson304/Script-Zeus-365/blob/main/Script-Zeus.rar) <br>
+Baixe a pasta zipada Script-Zeus [AQUI](https://github.com/Wanderson304/Script-Zeus-365/blob/main/Script-Zeus.rar) <br>
 Botão de Download fica na direita superior da janela <br>
 
 ![image](https://github.com/user-attachments/assets/bd7e60d6-587a-49d0-90a9-62b5c8281441)
@@ -50,11 +50,11 @@ Botão de Download fica na direita superior da janela <br>
 > - Você deve baixar apenas a pasta **Script-Zeus** em seguida extrair<br>
 > - A pasta **Script-Zeus** deve ser única. Deve existir uma única pasta com esse nome dentro da unidade C://<br>
 
-Após baixar a pasta **Zeus-365** Extraia para o mesmo nome  <br>
+Após baixar a pasta zipada **Script-Zeus** Extraia para o mesmo nome  <br>
 
 ![image](https://github.com/user-attachments/assets/9c7c10b3-9364-4c4e-9c69-fbd73359dc8d)
 
-Agora jogue a pasta **Zeus-365** para dentro da unidade C:\ do seu Sistema
+Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
 
 ![image](https://github.com/user-attachments/assets/02aebcf6-b4ea-492e-9bd3-112162e03531)
 
