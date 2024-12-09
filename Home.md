@@ -5,3 +5,4 @@
 <br>
 
 [ACESSAR CÓDIGO DO SCRIPT](https://github.com/Wanderson304/Script-Zeus-365) <br>
+[INSTALAÇÃO](https://github.com/Wanderson304/Script-Zeus-365/wiki/Instala%C3%A7%C3%A3o) <br>
