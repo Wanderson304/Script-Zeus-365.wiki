@@ -79,6 +79,6 @@ Pronto agora é aproveitar...
 
 Caso enfrente problemas durante a instalação e o uso do Script Zeus acesse o fórum de ajuda:
 
-CLIQUE AQUI PARA ABRIR O FORUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
+[CLIQUE AQUI PARA ABRIR O FORUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
 
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Zeus-365) <br>
