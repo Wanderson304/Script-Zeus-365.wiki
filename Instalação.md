@@ -47,7 +47,7 @@ Botão de Download fica na direita superior da janela <br>
 
 > [!IMPORTANT]
 > - Você deve baixar apenas a pasta **Script-Zeus.rar** em seguida extrair<br>
-> - A pasta Script-Zeus deve ser única, só deve existir uma pasta com esse nome !** em seguida extrair<br>
+> - A pasta **Script-Zeus** deve ser única, só deve existir uma pasta com esse nome dentro da unidade C://<br>
 
 
 Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
