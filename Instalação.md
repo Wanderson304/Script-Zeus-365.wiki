@@ -11,7 +11,7 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 > Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
 > PowerShell V.7 ou Superior <br>
 > Windows 10 ou Superior <br>
-> ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
+> Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
 #### Passo 1:  <br>
 Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
@@ -20,25 +20,25 @@ Caso SIM - AVANCE PARA O PASSO 2  <br>
 Caso NÃO - CLIQUE [AQUI](https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/PowerShell-7.4.6-win-x64.msi) para baixar o PowerShell V.7 e faça a instalação.
 
 #### Passo 2:  <br>
-Verifique se Excel que você estar usando é o 2016 ou posterior 
+Verifique se Excel que você está usando é o 2016 ou posterior  <br>
 somente a partir da versão 2016 é possível usar o Power Query<br>
 
 Caso SIM - AVANCE PARA O PASSO 3 <br>
-Caso SIM - NÃO PROSSIGA COM A INSTALAÇÃO
+Caso NÃO - NÃO PROSSIGA COM A INSTALAÇÃO
 
 #### Passo 3: <br>
 Mudar a politica do **ExecutionPolicy** temporariamente para **Bypass**<br>
-Essa ação é apenas durante a instalação caso não mude a configuração você 
+Essa ação é apenas durante a instalação caso não mude a configuração você  <br>
 enfrentará vários erros [VEJA AQUI](https://github.com/Wanderson304/Script-Zeus-365/issues/1) <br>
 
 Você pode desabilitar a politica do **ExecutionPolicy** temporariamente para **Bypass** ?
 
-Caso SIM - AVANCE PARA O PASSO 3 <br>
-Caso SIM - NÃO PROSSIGA COM A INSTALAÇÃO
+Caso SIM - [VEJA AQUI COMO DESABILITAR](https://github.com/Wanderson304/Script-Zeus-365/issues/1) após isso AVANCE PARA O PASSO 3 <br>
+Caso NÃO - NÃO PROSSIGA COM A INSTALAÇÃO
 
 #### Passo 4: <br>
 
-Realizar configuração do zeus
+Realizar configuração do Zeus 365
 
 Baixe o arquivo do Script Zeus [AQUI]() <br>
 Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
@@ -65,9 +65,10 @@ Durante a configuração você vai precisar confirmar algumas perguntas.
 ### Passo 5: <br>
 
 Iniciando o Zeus 365. Após a 1] configuração a tela inicial será aberta, mas caso não abra <br>
-automaticamente basta executar o arquivo Home.sp1, clique com o botão direito encima do arquivo e depois na opção **Executar com o PowerShell"
+automaticamente basta executar o arquivo Home.sp1, clique com o botão direito encima do arquivo e <br>
+depois na opção **Executar com o PowerShell**
 
-O arquivo Home.ps1 fica localizado no caminho C:\Script-Zeus\App, para facilitar crie uma atalho na área de trabalho.
+O arquivo **Home.ps1** fica localizado no caminho C:\Script-Zeus\App, para facilitar crie uma atalho na área de trabalho.
 
 ![image](https://github.com/user-attachments/assets/4adaf5b3-effe-489d-b513-5ff6fea32521)
 
