@@ -5,13 +5,13 @@
 **Scripts Prontos e sites**
 
 Nome: Office Report <br>
-[Acessar site](www.o365reports.com) <br>
+[Acessar site](https://wwww.o365reports.com) <br>
 
 Nome: AdminDroid <br>
-[Acessar site](www.admindroid.com) <br>
+[Acessar site](https://wwww.admindroid.com) <br>
 
 Nome: Salaudeen Rajack <br>
-[Salaudeen Rajack](www.sharepointdiary.com) <br>
+[Salaudeen Rajack](https://wwww.sharepointdiary.com) <br>
 
 **Criador do Zeus 365** 
 
