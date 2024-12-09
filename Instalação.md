@@ -1,24 +1,20 @@
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Zeus-365) <br>
 
-**Instalação**
+####Instalação
 
-[VIDEO DE INSTALÇÃO]() - [[Não disponível no momento]]<br>
-
-Ou 
-
-SIGA O TUTORIAL ABAIXO
 
 ==============================================================================
 
 Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisitos abaixo:
 
-- Microsoft Excel 2016 ou Superior | com recurso de Power Query 
-- PowerShell V.7 ou Superior
-- Windows 10 ou Superior
-- ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]]
+> [!IMPORTANT]
+> Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
+> PowerShell V.7 ou Superior <br>
+> Windows 10 ou Superior <br>
+> ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
 #### Passo 1:  <br>
-Verifique se seu computador estar usando o PowerShell V.7 ou versão superior<br>
+Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
 
 Caso SIM - AVANCE PARA O PASSO 2  <br>
 Caso NÃO - CLIQUE [AQUI](https://github.com/PowerShell/PowerShell/releases/download/v7.4.6/PowerShell-7.4.6-win-x64.msi) para baixar o PowerShell V.7 e faça a instalação.
@@ -77,8 +73,10 @@ O arquivo Home.ps1 fica localizado no caminho C:\Script-Zeus\App, para facilitar
 
 Pronto agora é aproveitar...
 
+![Zeus6-animado](https://github.com/user-attachments/assets/557293d9-fd23-400a-8725-d6d5a98286d7)
+
 Caso enfrente problemas durante a instalação e o uso do Script Zeus acesse o fórum de ajuda:
 
-[CLIQUE AQUI PARA ABRIR O FORUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
+[CLIQUE AQUI PARA ABRIR O FóRUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
 
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Zeus-365) <br>
