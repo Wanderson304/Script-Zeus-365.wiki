@@ -79,7 +79,7 @@ Durante a configuração você vai precisar confirmar algumas perguntas.
 
 ### Passo 5: <br>
 
-Iniciando o Script-Zeus. Após a instalação/configuração a tela inicial será abert <br>
+Iniciando o Script-Zeus. Após a instalação/configuração a tela inicial será aberta <br>
 
 ![image](https://github.com/user-attachments/assets/562b3c2d-ada1-42d0-a28b-9356ff6e3b74)
 
