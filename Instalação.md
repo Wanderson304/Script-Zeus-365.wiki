@@ -68,7 +68,7 @@ Digite o seguinte comando:
 cd C:\Script-Zeus
 
 ```
-Para iniciar a configuração basta digita o comando abaixo:
+Para iniciar a configuração basta digitar o comando abaixo:
 
 ```
 .\Start.ps1
