@@ -50,6 +50,9 @@ Botão de Download fica na direita superior da janela >br>
 
 Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
 
+> [!IMPORTANT]
+> A pasta Script-Zeus deve ser única, só deve existir uma pasta com esse nome !** em seguida extrair<br>
+
 Abra o aplicativo PowerShell com permissão de administrador <br>
 
 ![image](https://github.com/user-attachments/assets/4e4ccf9a-45f7-45bd-91fe-d8cabc94d75b)
