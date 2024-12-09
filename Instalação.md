@@ -40,7 +40,45 @@ Você pode desabilitar a politica do **ExecutionPolicy** temporariamente para **
 Caso SIM - AVANCE PARA O PASSO 3 <br>
 Caso SIM - NÃO PROSSIGA COM A INSTALAÇÃO
 
+#### Passo 4: <br>
 
+Realizar configuração do zeus
 
+Baixe o arquivo do Script Zeus [AQUI]() <br>
+Extraia o arquivo dentro da unidade C:\ do seu sistema <br>
+
+Abra o aplicativo PowerShell com permissão de administrador <br>
+
+![image](https://github.com/user-attachments/assets/4e4ccf9a-45f7-45bd-91fe-d8cabc94d75b)
+
+Digite o seguinte comando:
+
+```
+cd C:\Script-Zeus
+
+```
+Para iniciar a configuração basta digita o comando abaixo:
+
+```
+.\Start.ps1
+
+```
+
+Durante a configuração você vai precisar confirmar algumas perguntas.
+
+### Passo 5: <br>
+
+Iniciando o Zeus 365. Após a 1] configuração a tela inicial será aberta, mas caso não abra <br>
+automaticamente basta executar o arquivo Home.sp1, clique com o botão direito encima do arquivo e depois na opção **Executar com o PowerShell"
+
+O arquivo Home.ps1 fica localizado no caminho C:\Script-Zeus\App, para facilitar crie uma atalho na área de trabalho.
+
+![image](https://github.com/user-attachments/assets/4adaf5b3-effe-489d-b513-5ff6fea32521)
+
+Pronto agora é aproveitar...
+
+Caso enfrente problemas durante a instalação e o uso do Script Zeus acesse o fórum de ajuda:
+
+CLIQUE AQUI PARA ABRIR O FORUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
 
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Zeus-365) <br>
