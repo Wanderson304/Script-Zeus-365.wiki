@@ -77,6 +77,7 @@ Para iniciar a configuração basta digitar o comando abaixo:
 ```
 
 Durante a configuração você vai precisar confirmar algumas perguntas.
+Para aceitar as perguntas digite [[A]] ou [[a]]
 
 ### Passo 5: <br>
 
