@@ -77,7 +77,7 @@ Para iniciar a configuração basta digitar o comando abaixo:
 ```
 
 Durante a configuração você vai precisar confirmar algumas perguntas.
-Para aceitar as perguntas digite [[A]] ou [[a]]
+digite [[A]] ou [[a]] para aceitar cada pergunta.
 
 ### Passo 5: <br>
 
@@ -98,6 +98,6 @@ Pronto agora é aproveitar ⚡️🔱⚡️ 🏛️ ⚡️🔱⚡️ !!!
 
 Caso enfrente problemas durante a instalação ou o uso do Script Zeus acesse o fórum de ajuda:
 
-[CLIQUE AQUI PARA ABRIR O FóRUM DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
+[CLIQUE AQUI PARA ABRIR O Fórum DE AJUDA](https://github.com/Wanderson304/Script-Zeus-365/issues) <br>
 
 << [VOLTAR PARA TELA INICIAL](https://github.com/Wanderson304/Script-Zeus-365) <br>
