@@ -9,9 +9,9 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 
 > [!IMPORTANT]
 > - Microsoft Excel 2016 ou Superior | com recurso de Power Query <br>
+> - Execução de Macros Habilita no Excel  <br>
 > - PowerShell V.7 ou Superior <br>
 > - Windows 10 ou Superior <br>
-> - Habilitar a execução de Macros no Excel  <br>
 > - Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
 #### Passo 1:  <br>
