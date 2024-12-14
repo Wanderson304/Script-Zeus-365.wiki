@@ -14,15 +14,17 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 > - Windows 10 ou Superior <br>
 > - Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
+Olá, você tem duas opções para configurar o Zeus 365 <br>
 
 #### Opção 01
 
-[ASSISTA O VÍDEO DE INSTALAÇÃO AQUI](https://www.youtube.com/watch?v=H29OyZECxWw&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=2) <br>
+ASSISTA O VÍDEO DE INSTALAÇÃO AQUI:
 
+[CLIQUE AQUI](https://www.youtube.com/watch?v=H29OyZECxWw&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=2) <br>
 
 #### Opção 02 <br>
 
-SIGA O PASSO A PASSO ABAIXO
+SIGA O PASSO A PASSO ABAIXO:
 
 #### Passo 1:  <br>
 Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
