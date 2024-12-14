@@ -64,9 +64,13 @@ Botão de Download fica na direita superior da janela <br>
 
 Após baixar a pasta zipada **Script-Zeus** Extraia para o mesmo nome  <br>
 
+[[ATENÇÃO:]] 
+Dentro da pasta **Script-Zeus** não pode ter outra pasta **Script-Zeus**
+
 ![image](https://github.com/user-attachments/assets/9c7c10b3-9364-4c4e-9c69-fbd73359dc8d)
 
 Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
+
 
 ![image](https://github.com/user-attachments/assets/02aebcf6-b4ea-492e-9bd3-112162e03531)
 
