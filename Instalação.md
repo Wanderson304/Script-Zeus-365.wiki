@@ -15,7 +15,7 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 > - Politica ExecutionPolicy no modo Bypass [[Atenção: somente na primeira instalação]] <br>
 
 
-#### Opção 1
+#### Opção 01
 
 [ASSISTA O VÍDEO DE INSTALAÇÃO AQUI](https://www.youtube.com/watch?v=H29OyZECxWw&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=2) <br>
 
