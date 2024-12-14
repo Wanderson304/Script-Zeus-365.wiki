@@ -19,7 +19,8 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 
 [ASSISTA O VÍDEO DE INSTALAÇÃO AQUI](https://www.youtube.com/watch?v=H29OyZECxWw&list=PL6X1uOqoBPc0Um6L5r65NFr4sQ2YkvoNH&index=2) <br>
 
-#### Opção 02 
+
+#### Opção 02 <br>
 
 SIGA O PASSO A PASSO ABAIXO
 
