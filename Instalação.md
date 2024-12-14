@@ -23,8 +23,6 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 
 SIGA O PASSO A PASSO ABAIXO
 
-https://github.com/Wanderson304/Script-Zeus-365/issues/5
-
 #### Passo 1:  <br>
 Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
 
