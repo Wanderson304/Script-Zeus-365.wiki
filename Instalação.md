@@ -23,6 +23,8 @@ Para usar o Zeus 365 garanta que seu servidor ou computador atende aos requisito
 
 SIGA O PASSO A PASSO ABAIXO
 
+https://github.com/Wanderson304/Script-Zeus-365/issues/5
+
 #### Passo 1:  <br>
 Verifique se seu computador está usando o PowerShell V.7 ou versão superior<br>
 
@@ -68,6 +70,14 @@ Agora jogue a pasta **Script-Zeus** para dentro da unidade C:\ do seu Sistema
 
 ![image](https://github.com/user-attachments/assets/02aebcf6-b4ea-492e-9bd3-112162e03531)
 
+#### Passo 5 <br>
+
+Adicionar o caminho **C:\Script-Zeus** na lista confiável do Excel
+
+[CLIQUE AQUI PARA VER O PASSO A PASSO](https://github.com/Wanderson304/Script-Zeus-365/issues/5) <br>
+
+#### Passo 6 <br>
+
 Abra o aplicativo PowerShell com permissão de administrador <br>
 
 ![image](https://github.com/user-attachments/assets/4e4ccf9a-45f7-45bd-91fe-d8cabc94d75b)
@@ -88,7 +98,7 @@ Para iniciar a configuração basta digitar o comando abaixo:
 Durante a configuração você vai precisar confirmar algumas perguntas.
 digite [[A]] ou [[a]] para aceitar cada pergunta.
 
-### Passo 5: <br>
+### Passo 7: <br>
 
 Iniciando o Script-Zeus. Após a instalação/configuração a tela inicial será aberta <br>
 
