@@ -90,7 +90,7 @@ Abra o aplicativo PowerShell com permissão de administrador <br>
 Digite o seguinte comando:
 
 ```
-cd C:\Script-Zeus em seguida aperte enter
+cd C:\Script-Zeus em seguida aperte Enter
 
 ```
 Para iniciar a configuração basta digitar o comando abaixo:
