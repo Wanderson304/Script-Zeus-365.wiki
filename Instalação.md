@@ -87,16 +87,17 @@ Abra o aplicativo PowerShell com permissão de administrador <br>
 
 ![image](https://github.com/user-attachments/assets/4e4ccf9a-45f7-45bd-91fe-d8cabc94d75b)
 
-Digite o seguinte comando:
+Digite o seguinte comando, em seguida aperte Enter
 
 ```
-cd C:\Script-Zeus em seguida aperte Enter
+cd C:\Script-Zeus 
 
 ```
 Para iniciar a configuração basta digitar o comando abaixo:
+em seguida aperte Enter
 
 ```
-.\Start.ps1 em seguida aperte Enter
+.\Start.ps1 
 
 ```
 
