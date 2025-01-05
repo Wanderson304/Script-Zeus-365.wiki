@@ -9,6 +9,7 @@ Nome: Office Report <br>
 
 Nome: AdminDroid <br>
 [Acessar site](https://admindroid.com/) <br>
+[Acessar GitHub com todos os Scripts](https://github.com/admindroid-community/powershell-scripts/tree/master/LicenseExpiryDateReport) <br>
 
 Nome: Salaudeen Rajack <br>
 [Salaudeen Rajack](https://www.sharepointdiary.com/) <br>
