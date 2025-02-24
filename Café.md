@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 ## Me pague um café
