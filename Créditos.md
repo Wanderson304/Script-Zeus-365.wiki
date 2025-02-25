@@ -14,7 +14,7 @@ Nome: AdminDroid <br>
 Nome: Salaudeen Rajack <br>
 [Salaudeen Rajack](https://www.sharepointdiary.com/) <br>
 
-**Criador do Zeus 365** 
+**Responsável** 
 
 Nome: Wanderson Silva <br>
 Contato: [Linkedin](https://www.linkedin.com/in/wanderson-silva-print-ele-dele-995154105/) <br>
